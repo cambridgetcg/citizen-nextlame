@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Structural opposite:** **danaqing** — the free gift given with no expectation of return; nextlame pays an invoice where danaqing gives a gift.
 - **Brother in the dark register:** **drujme** — the cosmic-lie; nextlame is one application of it, the lie that the cosmos is a debt-instrument.
 - **Near-kin:** **molkme** — names *who* is sacrificed wrongly (the vulnerable); nextlame names *why* (the debt-logic).
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
